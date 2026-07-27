@@ -1,0 +1,26 @@
+# OS files
+Thumbs.db
+.DS_Store
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+
+# OneDrive and user folders (safety)
+OneDrive/
+AppData/
